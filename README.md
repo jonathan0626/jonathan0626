@@ -8,18 +8,31 @@
 
 ### Selected projects
 
-**[TurnDeal](https://github.com/muen1019/TurnDeal)** &nbsp; `TypeScript` `React` `Node.js`<br>
-**1st place** · 2026 Sea × OpenAI Regional Codex Hackathon, Taiwan · [Interactive demo](https://muen1019.github.io/TurnDeal/how-it-works/#demo) · [Video](https://www.youtube.com/shorts/M061XBo8QGg)<br>
-Built the mobile interface and integrated checkout for a marketplace where AI agents negotiate prices.
+<a href="https://muen1019.github.io/TurnDeal/story/#journey">
+  <img align="right" width="34%" src="https://muen1019.github.io/TurnDeal/photos/award.webp" alt="TurnDeal team receiving first place in Taiwan">
+</a>
+
+## [TurnDeal](https://github.com/muen1019/TurnDeal) &nbsp;<img src="./assets/first-place.svg" height="20" alt="1st place">
+
+**Sea × OpenAI Regional Codex Hackathon** · Taiwan&nbsp;2026
+
+TurnDeal uses AI to negotiate with **up to five sellers at once** and rank their offers.<br>
+I built the request parser and product search, then integrated mobile checkout.
+
+`TypeScript` `React` `Node.js`
+
+**[Interactive demo](https://muen1019.github.io/TurnDeal/how-it-works/#demo)** &nbsp;·&nbsp; [Video](https://www.youtube.com/shorts/M061XBo8QGg) &nbsp;·&nbsp; [My commits](https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626)
+
+---
 
 **[Autonomous rover](https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision)** &nbsp; `C++` `ROS` `OpenCV`<br>
-Integrated infrared navigation, automatic framing, and smile-triggered photography.
+Combined infrared navigation with automatic framing and smile detection.
 
 **[Stanford robot arm](https://github.com/jonathan0626/NYCU-Robotics-Course)** &nbsp; `MATLAB`<br>
-Computed up to eight joint configurations per pose and simulated the arm’s trajectory in 3D.
+Computed up to eight joint configurations per pose and simulated 3D trajectories.
 
 **[Linux kernel projects](https://github.com/jonathan0626/Operating-Systems-Projects)** &nbsp; `C` `RISC-V` `QEMU`<br>
-Added two system calls, compared thread scheduling policies, and wrote a kernel module.
+Added two system calls, compared scheduling policies, and wrote a kernel module.
 
 **[VS Code Stickers](https://github.com/jonathan0626/vscode-stickers)** &nbsp; `JavaScript`<br>
-Developed a VS Code extension for animated stickers, custom folder icons, and shareable themes.
+Built an extension for custom themes, folder icons, and animated stickers.
