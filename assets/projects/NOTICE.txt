@@ -1,0 +1,10 @@
+The five WebP thumbnails are scaled from the corresponding projects' docs/cover.png
+files. The covers retain their original proportions inside rounded frames.
+
+stickers.webp includes a 3D adaptation of Spouting Whale (U+1F433) from
+Google LLC / Google Fonts, Noto Emoji. The sticker changes the original shape,
+colors, lighting and border.
+
+Original artwork: https://github.com/googlefonts/noto-emoji/blob/main/2D/png/512/emoji_u1f433.png
+Source project: https://github.com/jonathan0626/vscode-stickers
+The whale artwork is licensed under Apache License 2.0. See Apache-2.0.txt.
