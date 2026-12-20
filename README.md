@@ -9,10 +9,10 @@
 ## Selected projects
 
 <a href="https://muen1019.github.io/TurnDeal/story/#journey">
-  <img align="right" width="34%" src="https://muen1019.github.io/TurnDeal/photos/award.webp" alt="TurnDeal team receiving first place in Taiwan">
+  <img align="right" width="32%" src="https://muen1019.github.io/TurnDeal/photos/award.webp" alt="TurnDeal team receiving first place in Taiwan">
 </a>
 
-### [TurnDeal](https://github.com/muen1019/TurnDeal) &nbsp;<a href="https://muen1019.github.io/TurnDeal/story/#journey"><img src="./assets/first-place.svg" height="18" alt="1st place"></a>
+### [TurnDeal](https://github.com/muen1019/TurnDeal) &nbsp;<sub><a href="https://muen1019.github.io/TurnDeal/story/#journey"><img src="./assets/first-place.svg" height="18" alt="1st place"></a></sub>
 
 **Sea × OpenAI Regional Codex Hackathon** · Taiwan&nbsp;2026
 
