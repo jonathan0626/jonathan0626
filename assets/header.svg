@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Jonathan Peng</title>
+  <desc id="desc">Computer Vision, Robotics and AI Systems</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#101f37"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="280" rx="14"/></clipPath>
+    <linearGradient id="filament" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#9cd9ff" stop-opacity=".86"/>
+      <stop offset=".5" stop-color="#539cff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#4456aa" stop-opacity=".14"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#navy)"/>
+    <g transform="translate(925 140)" fill="none" stroke="url(#filament)" stroke-width="1.8">
+      <ellipse rx="122" ry="58" transform="translate(0 0) rotate(-52)"/>
+      <ellipse rx="122" ry="58" transform="translate(5 0) rotate(-48.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(10 0) rotate(-45)"/>
+      <ellipse rx="122" ry="58" transform="translate(15 0) rotate(-41.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(20 0) rotate(-38)"/>
+      <ellipse rx="122" ry="58" transform="translate(25 0) rotate(-34.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(30 0) rotate(-31)"/>
+      <ellipse rx="122" ry="58" transform="translate(35 0) rotate(-27.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(40 0) rotate(-24)"/>
+      <ellipse rx="122" ry="58" transform="translate(45 0) rotate(-20.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(50 0) rotate(-17)"/>
+      <ellipse rx="122" ry="58" transform="translate(55 0) rotate(-13.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(60 0) rotate(-10)"/>
+      <ellipse rx="122" ry="58" transform="translate(65 0) rotate(-6.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(70 0) rotate(-3)"/>
+      <ellipse rx="122" ry="58" transform="translate(75 0) rotate(0.5)"/>
+      <ellipse rx="122" ry="58" transform="translate(80 0) rotate(4)"/>
+      <ellipse rx="122" ry="58" transform="translate(85 0) rotate(7.5)"/>
+    </g>
+  </g>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="65" y="135" fill="#f7faff" font-size="89" font-weight="600" letter-spacing="-3.5"
+          textLength="587" lengthAdjust="spacingAndGlyphs">Jonathan Peng</text>
+    <g fill="#bfd0e6" font-size="33" font-weight="400">
+      <text x="69" y="210" textLength="246" lengthAdjust="spacingAndGlyphs">Computer Vision</text>
+      <text x="376" y="210" textLength="127" lengthAdjust="spacingAndGlyphs">Robotics</text>
+      <text x="564" y="210" textLength="160" lengthAdjust="spacingAndGlyphs">AI Systems</text>
+    </g>
+    <path d="M349 186l-9 27m198-27-9 27" fill="none" stroke="#5c85b7" stroke-width="2.5"/>
+  </g>
+</svg>
