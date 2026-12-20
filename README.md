@@ -6,13 +6,13 @@
 
 **[Portfolio](https://www.jonathan-peng.com/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jonathan-peng-292ba517a/) &nbsp;·&nbsp; [Email](mailto:arroyoisalsogood@gmail.com)
 
-### Selected projects
+## Selected projects
 
 <a href="https://muen1019.github.io/TurnDeal/story/#journey">
   <img align="right" width="34%" src="https://muen1019.github.io/TurnDeal/photos/award.webp" alt="TurnDeal team receiving first place in Taiwan">
 </a>
 
-## [TurnDeal](https://github.com/muen1019/TurnDeal) &nbsp;<img src="./assets/first-place.svg" height="20" alt="1st place">
+### [TurnDeal](https://github.com/muen1019/TurnDeal) &nbsp;<a href="https://muen1019.github.io/TurnDeal/story/#journey"><img src="./assets/first-place.svg" height="18" alt="1st place"></a>
 
 **Sea × OpenAI Regional Codex Hackathon** · Taiwan&nbsp;2026
 
