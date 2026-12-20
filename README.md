@@ -90,31 +90,31 @@ I built the request parser and product search, then integrated mobile checkout.
 <p align="center">
   <a href="https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision#try-the-replay">
     <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/rover-small.svg">
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/rover-small.svg">
       <img src="./assets/links/rover.svg" alt="Rover replay">
     </picture>
   </a>
   <a href="https://github.com/jonathan0626/NYCU-Robotics-Course#replay-the-motion">
     <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/arm-small.svg">
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/arm-small.svg">
       <img src="./assets/links/arm.svg" alt="Arm replay">
     </picture>
   </a>
   <a href="https://github.com/jonathan0626/Operating-Systems-Projects#what-gets-the-cpu">
     <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/cpu-small.svg">
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/cpu-small.svg">
       <img src="./assets/links/cpu.svg" alt="CPU trace">
     </picture>
   </a>
   <a href="https://github.com/jonathan0626/vscode-stickers/releases/tag/v1.9.0">
     <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/stickers-small.svg">
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/stickers-small.svg">
       <img src="./assets/links/stickers.svg" alt="Stickers v1.9.0">
     </picture>
   </a>
   <a href="https://github.com/jonathan0626/hypothermia/blob/main/docs/model.md">
     <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/model-small.svg">
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/model-small.svg">
       <img src="./assets/links/model.svg" alt="Thermal model">
     </picture>
   </a>
