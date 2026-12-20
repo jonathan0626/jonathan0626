@@ -51,7 +51,25 @@
   </a>
 </p>
 
-I built the request parser and product search, then integrated mobile checkout.
+### My role · Product engineering
+
+<p>
+  <a href="https://github.com/muen1019/TurnDeal/commit/65de891f9a6608da4001479f5bb35e14dc4ace74" title="View the request validation commit"><img align="right" width="42" src="./assets/contributions/intent.svg" alt="View request validation commit"></a>
+  <strong>Request validation</strong><br>
+  Validated LLM output against each buyer’s original request to distinguish target prices from hard spending limits.
+</p>
+
+<p>
+  <a href="https://github.com/muen1019/TurnDeal/commit/c6dbfe0e6dd72365a0b1c2f5dd3c5a2066a5f62b" title="View the seller matching commit"><img align="right" width="42" src="./assets/contributions/discovery.svg" alt="View seller matching commit"></a>
+  <strong>Seller matching</strong><br>
+  Built a ranking engine for 120 demo listings stored in SQLite and kept buyer budgets out of quote requests.
+</p>
+
+<p>
+  <a href="https://github.com/muen1019/TurnDeal/commit/b8fa9c6e763c5bf13129119764f6ce2f0feae614" title="View the mobile experience commit"><img align="right" width="42" src="./assets/contributions/mobile.svg" alt="View mobile experience commit"></a>
+  <strong>Mobile experience</strong><br>
+  Redesigned the React shopping flow and integrated shipping details, simulated checkout, and order recovery.
+</p>
 
 <p align="center">
   <a href="https://www.youtube.com/shorts/M061XBo8QGg">
@@ -80,42 +98,16 @@ I built the request parser and product search, then integrated mobile checkout.
 ---
 
 <p align="center">
-  <a href="https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision"><img width="268" src="./assets/projects/rover.webp" alt="Autonomous Rover — IR beacon tracking and smile-triggered photography"></a>
-  <a href="https://github.com/jonathan0626/NYCU-Robotics-Course"><img width="268" src="./assets/projects/arm.webp" alt="Stanford Arm Motion Lab — joint-space and Cartesian trajectory planning"></a>
-  <a href="https://github.com/jonathan0626/Operating-Systems-Projects"><img width="268" src="./assets/projects/linux.webp" alt="Linux Systems Lab — RISC-V system calls, scheduling and a kernel driver"></a>
-  <a href="https://github.com/jonathan0626/vscode-stickers"><img width="268" src="./assets/projects/stickers.webp" alt="VS Code Stickers — animated stickers, folder icons and themes for Windows"></a>
-  <a href="https://github.com/jonathan0626/hypothermia"><img width="268" src="./assets/projects/hypothermia.webp" alt="Hypothermia Simulator — a 12-hour heat transfer model for sleeping bags"></a>
+  <a href="https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/rover-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/rover-compact.webp"><img width="49%" src="./assets/gallery/rover-wide.webp" alt="Autonomous Rover — IR navigation and smile-triggered photography"></picture></a><a href="https://github.com/jonathan0626/NYCU-Robotics-Course"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/arm-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/arm-compact.webp"><img width="49%" src="./assets/gallery/arm-wide.webp" alt="Stanford Arm Motion Lab — Joint-space and Cartesian trajectory planning"></picture></a><br>
+  <a href="https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision#try-the-replay"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/rover-action-phone.svg"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/rover-action-compact.svg"><img width="49%" src="./assets/gallery/rover-action-wide.svg" alt="Autonomous Rover — Rover replay"></picture></a><a href="https://github.com/jonathan0626/NYCU-Robotics-Course#replay-the-motion"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/arm-action-phone.svg"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/arm-action-compact.svg"><img width="49%" src="./assets/gallery/arm-action-wide.svg" alt="Stanford Arm Motion Lab — Arm replay"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision#try-the-replay">
-    <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/rover-small.svg">
-      <img src="./assets/links/rover.svg" alt="Rover replay">
-    </picture>
-  </a>
-  <a href="https://github.com/jonathan0626/NYCU-Robotics-Course#replay-the-motion">
-    <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/arm-small.svg">
-      <img src="./assets/links/arm.svg" alt="Arm replay">
-    </picture>
-  </a>
-  <a href="https://github.com/jonathan0626/Operating-Systems-Projects#what-gets-the-cpu">
-    <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/cpu-small.svg">
-      <img src="./assets/links/cpu.svg" alt="CPU trace">
-    </picture>
-  </a>
-  <a href="https://github.com/jonathan0626/vscode-stickers/releases/tag/v1.9.0">
-    <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/stickers-small.svg">
-      <img src="./assets/links/stickers.svg" alt="Stickers v1.9.0">
-    </picture>
-  </a>
-  <a href="https://github.com/jonathan0626/hypothermia/blob/main/docs/model.md">
-    <picture>
-      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1011px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/model-small.svg">
-      <img src="./assets/links/model.svg" alt="Thermal model">
-    </picture>
-  </a>
+  <a href="https://github.com/jonathan0626/Operating-Systems-Projects"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/linux-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/linux-compact.webp"><img width="49%" src="./assets/gallery/linux-wide.webp" alt="Linux Systems Lab — RISC-V system calls, thread scheduling and a kernel driver"></picture></a><a href="https://github.com/jonathan0626/vscode-stickers"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/stickers-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/stickers-compact.webp"><img width="49%" src="./assets/gallery/stickers-wide.webp" alt="VS Code Stickers — Animated stickers, themes and custom folder icons"></picture></a><br>
+  <a href="https://github.com/jonathan0626/Operating-Systems-Projects#what-gets-the-cpu"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/linux-action-phone.svg"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/linux-action-compact.svg"><img width="49%" src="./assets/gallery/linux-action-wide.svg" alt="Linux Systems Lab — CPU trace"></picture></a><a href="https://github.com/jonathan0626/vscode-stickers/releases/tag/v1.9.0"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/stickers-action-phone.svg"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/stickers-action-compact.svg"><img width="49%" src="./assets/gallery/stickers-action-wide.svg" alt="VS Code Stickers — Release v1.9.0"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jonathan0626/hypothermia"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/hypothermia-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/hypothermia-compact.webp"><img width="98%" src="./assets/gallery/hypothermia-wide.webp" alt="Hypothermia Simulator — A 12-hour sleeping bag simulation using local weather data"></picture></a><br>
+  <a href="https://github.com/jonathan0626/hypothermia/blob/main/docs/model.md"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/hypothermia-action-phone.svg"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/hypothermia-action-compact.svg"><img width="98%" src="./assets/gallery/hypothermia-action-wide.svg" alt="Hypothermia Simulator — Thermal model"></picture></a>
 </p>

@@ -1,0 +1,1 @@
+These layouts use the same artwork as the five project covers in ../projects. The stickers tiles include the Spouting Whale adaptation from Google's Noto Emoji artwork. Attribution and modifications are described in ../projects/NOTICE.txt. The associated Apache License 2.0 is included in ../projects/Apache-2.0.txt.
