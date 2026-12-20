@@ -7,7 +7,29 @@
   </a>
 </p>
 
-**[Portfolio](https://www.jonathan-peng.com/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jonathan-peng-292ba517a/) &nbsp;·&nbsp; [Email](mailto:arroyoisalsogood@gmail.com)
+<p align="center">
+  <a href="https://www.jonathan-peng.com/">
+    <picture>
+      <source media="(max-width: 478px)" srcset="./assets/links/portfolio-small.svg">
+      <source media="(max-width: 946px)" srcset="./assets/links/portfolio-medium.svg">
+      <img src="./assets/links/portfolio.svg" width="32%" alt="Portfolio">
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/jonathan-peng-292ba517a/">
+    <picture>
+      <source media="(max-width: 478px)" srcset="./assets/links/linkedin-small.svg">
+      <source media="(max-width: 946px)" srcset="./assets/links/linkedin-medium.svg">
+      <img src="./assets/links/linkedin.svg" width="32%" alt="LinkedIn">
+    </picture>
+  </a>
+  <a href="mailto:arroyoisalsogood@gmail.com">
+    <picture>
+      <source media="(max-width: 478px)" srcset="./assets/links/email-small.svg">
+      <source media="(max-width: 946px)" srcset="./assets/links/email-medium.svg">
+      <img src="./assets/links/email.svg" width="32%" alt="Email">
+    </picture>
+  </a>
+</p>
 
 ## Selected projects
 
@@ -31,7 +53,29 @@
 
 I built the request parser and product search, then integrated mobile checkout.
 
-[Video](https://www.youtube.com/shorts/M061XBo8QGg) · [Our&nbsp;story](https://muen1019.github.io/TurnDeal/story/#journey) · [My&nbsp;commits](https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626)
+<p align="center">
+  <a href="https://www.youtube.com/shorts/M061XBo8QGg">
+    <picture>
+      <source media="(max-width: 379px)" srcset="./assets/links/video-tiny.svg">
+      <source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/video-small.svg">
+      <img src="./assets/links/video.svg" alt="Video">
+    </picture>
+  </a>
+  <a href="https://muen1019.github.io/TurnDeal/story/#journey">
+    <picture>
+      <source media="(max-width: 379px)" srcset="./assets/links/story-tiny.svg">
+      <source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/story-small.svg">
+      <img src="./assets/links/story.svg" alt="Our story">
+    </picture>
+  </a>
+  <a href="https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626">
+    <picture>
+      <source media="(max-width: 379px)" srcset="./assets/links/commits-tiny.svg">
+      <source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/commits-small.svg">
+      <img src="./assets/links/commits.svg" alt="My commits">
+    </picture>
+  </a>
+</p>
 
 ---
 
@@ -44,9 +88,34 @@ I built the request parser and product search, then integrated mobile checkout.
 </p>
 
 <p align="center">
-  <a href="https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision#try-the-replay">Rover&nbsp;replay</a> &nbsp;&nbsp;
-  <a href="https://github.com/jonathan0626/NYCU-Robotics-Course#replay-the-motion">Arm&nbsp;replay</a> &nbsp;&nbsp;
-  <a href="https://github.com/jonathan0626/Operating-Systems-Projects#what-gets-the-cpu">CPU&nbsp;trace</a> &nbsp;&nbsp;
-  <a href="https://github.com/jonathan0626/vscode-stickers/releases/tag/v1.9.0">Stickers&nbsp;v1.9.0</a> &nbsp;&nbsp;
-  <a href="https://github.com/jonathan0626/hypothermia/blob/main/docs/model.md">Thermal&nbsp;model</a>
+  <a href="https://github.com/jonathan0626/Autonomous-Mobile-Robot-with-Computer-Vision#try-the-replay">
+    <picture>
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/rover-small.svg">
+      <img src="./assets/links/rover.svg" alt="Rover replay">
+    </picture>
+  </a>
+  <a href="https://github.com/jonathan0626/NYCU-Robotics-Course#replay-the-motion">
+    <picture>
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/arm-small.svg">
+      <img src="./assets/links/arm.svg" alt="Arm replay">
+    </picture>
+  </a>
+  <a href="https://github.com/jonathan0626/Operating-Systems-Projects#what-gets-the-cpu">
+    <picture>
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/cpu-small.svg">
+      <img src="./assets/links/cpu.svg" alt="CPU trace">
+    </picture>
+  </a>
+  <a href="https://github.com/jonathan0626/vscode-stickers/releases/tag/v1.9.0">
+    <picture>
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/stickers-small.svg">
+      <img src="./assets/links/stickers.svg" alt="Stickers v1.9.0">
+    </picture>
+  </a>
+  <a href="https://github.com/jonathan0626/hypothermia/blob/main/docs/model.md">
+    <picture>
+      <source media="(max-width: 551px), (min-width: 695px) and (max-width: 842px), (min-width: 983px) and (max-width: 1023px), (min-width: 1052px) and (max-width: 1239px)" srcset="./assets/links/model-small.svg">
+      <img src="./assets/links/model.svg" alt="Thermal model">
+    </picture>
+  </a>
 </p>
