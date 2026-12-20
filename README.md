@@ -8,20 +8,19 @@
 
 ## Selected projects
 
-<a href="https://muen1019.github.io/TurnDeal/story/#journey">
-  <img align="right" width="33%" src="https://muen1019.github.io/TurnDeal/photos/award.webp" alt="The TurnDeal team receiving first place in Taiwan">
-</a>
+<p>
+  <a href="https://github.com/muen1019/TurnDeal">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/projects/turndeal-mobile.webp">
+      <img src="./assets/projects/turndeal.webp" width="100%" alt="TurnDeal — 1st Place, Sea × OpenAI Regional Codex Hackathon, Taiwan 2026. Team award photo. TypeScript, React and Node.js.">
+    </picture>
+  </a>
+</p>
 
-### [TurnDeal](https://github.com/muen1019/TurnDeal) <sub><a href="https://muen1019.github.io/TurnDeal/story/#journey"><img src="./assets/first-place.svg" height="17" alt="1st place"></a></sub>
-
-**Sea × OpenAI Regional Codex Hackathon** · Taiwan&nbsp;2026
-
-AI agents negotiate with **up to five sellers at once** and rank offers.<br>
+AI agents negotiate with **up to five sellers at once** and rank their offers.<br>
 I built the request parser and product search, then integrated mobile checkout.
 
-`TypeScript` `React` `Node.js`
-
-**[Try&nbsp;the&nbsp;demo](https://muen1019.github.io/TurnDeal/how-it-works/#demo)** &nbsp;·&nbsp; [Video](https://www.youtube.com/shorts/M061XBo8QGg) &nbsp;·&nbsp; [My&nbsp;commits](https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626)
+**[Demo](https://muen1019.github.io/TurnDeal/how-it-works/#demo)** · [Video](https://www.youtube.com/shorts/M061XBo8QGg) · [Our&nbsp;story](https://muen1019.github.io/TurnDeal/story/#journey) · [My&nbsp;commits](https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626)
 
 ---
 
