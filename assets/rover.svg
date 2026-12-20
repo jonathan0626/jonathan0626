@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="74" viewBox="0 0 120 74" role="img" aria-labelledby="title">
+  <title id="title">IR-guided camera rover</title>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#081327"/><stop offset="1" stop-color="#163663"/>
+    </linearGradient>
+    <linearGradient id="ice">
+      <stop stop-color="#b7e9ff"/><stop offset="1" stop-color="#6baeff"/>
+    </linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r=".9" fill="#699bd4" opacity=".33"/>
+    </pattern>
+  </defs>
+  <rect width="120" height="74" rx="11" fill="url(#navy)"/>
+  <rect x=".7" y=".7" width="118.6" height="72.6" rx="10.3" stroke="#82b7f1" stroke-opacity=".3" fill="url(#dots)"/>
+  <g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 59h94" stroke="#3c618a" stroke-width="1.5"/>
+    <path d="M27 45v-9h33l10 10v5H28z" fill="#1b5384" stroke="url(#ice)" />
+    <path d="M40 35V24m11 11V24M24 41h-4m9-6v-6" stroke="#7db9f5"/>
+    <rect x="32" y="15" width="28" height="12" rx="4" fill="#0c213e" stroke="#bae6ff"/>
+    <path d="m60 19 7-3v10l-7-3z" fill="#93d5ff" stroke="#93d5ff"/>
+    <circle cx="40" cy="21" r="2" fill="#63e2e7"/><circle cx="51" cy="21" r="2" fill="#63e2e7"/>
+    <g fill="#091a32" stroke="#8dcaff"><circle cx="34" cy="51" r="8"/><circle cx="60" cy="51" r="8"/></g>
+    <path d="M34 51h.1M60 51h.1" stroke="white" stroke-width="4"/>
+    <path d="M75 16q6 5 0 10m7-16q12 11 0 22" stroke="#67dedb" />
+    <path d="M99 58V29m-6 29h12" stroke="#6798ce"/><circle cx="99" cy="22" r="5" fill="#f8bf72"/>
+  </g>
+</svg>

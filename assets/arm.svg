@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="74" viewBox="0 0 120 74" role="img" aria-labelledby="title">
+  <title id="title">Stanford arm and wrist path</title>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#081327"/><stop offset="1" stop-color="#163663"/>
+    </linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r=".9" fill="#699bd4" opacity=".33"/>
+    </pattern>
+  </defs>
+  <rect width="120" height="74" rx="11" fill="url(#navy)"/>
+  <rect x=".7" y=".7" width="118.6" height="72.6" rx="10.3" stroke="#82b7f1" stroke-opacity=".3" fill="url(#dots)"/>
+  <g fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M11 59h98" stroke="#3c618a" stroke-width="1.5"/>
+    <path d="M17 58h33l-5-8H22z" fill="#246098" stroke="#a9d9ff"/>
+    <path d="m33 50 13-28 34 9" stroke="#80c0ff" stroke-width="10"/>
+    <path d="m33 50 13-28 34 9" stroke="#12345d" stroke-width="5"/>
+    <g fill="#12345d" stroke="#d1ecff"><circle cx="46" cy="22" r="7"/><circle cx="33" cy="47" r="6"/><circle cx="80" cy="31" r="4"/></g>
+    <path d="m84 32 7 2-2 6 5 4m-3-10 5-4 5 4" stroke="#b1d9ff"/>
+    <path d="M68 10Q106 14 99 53" stroke="#62dfde" stroke-dasharray="2 5" stroke-width="2"/>
+    <circle cx="99" cy="53" r="3.6" fill="#ffc782"/><circle cx="46" cy="22" r="2" fill="#69e2e5"/>
+  </g>
+</svg>
