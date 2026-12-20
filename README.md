@@ -1,6 +1,9 @@
 <p>
   <a href="https://www.jonathan-peng.com/">
-    <img src="./assets/header.svg" width="100%" alt="Jonathan Peng · Computer Vision, Robotics and AI Systems">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/header-mobile.webp">
+      <img src="./assets/header.webp" width="100%" alt="Jonathan Peng · Computer Vision, Robotics and AI Systems">
+    </picture>
   </a>
 </p>
 
@@ -17,10 +20,18 @@
   </a>
 </p>
 
-AI agents negotiate with **up to five sellers at once** and rank their offers.<br>
+<p>
+  <a href="https://muen1019.github.io/TurnDeal/how-it-works/#demo">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/projects/turndeal-demo-mobile.webp">
+      <img src="./assets/projects/turndeal-demo.webp" width="100%" alt="Try the TurnDeal demo. Describe what you need, set a budget and delivery date, then let AI negotiate with up to five sellers at once. Compare offers and choose a deal.">
+    </picture>
+  </a>
+</p>
+
 I built the request parser and product search, then integrated mobile checkout.
 
-**[Demo](https://muen1019.github.io/TurnDeal/how-it-works/#demo)** · [Video](https://www.youtube.com/shorts/M061XBo8QGg) · [Our&nbsp;story](https://muen1019.github.io/TurnDeal/story/#journey) · [My&nbsp;commits](https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626)
+[Video](https://www.youtube.com/shorts/M061XBo8QGg) · [Our&nbsp;story](https://muen1019.github.io/TurnDeal/story/#journey) · [My&nbsp;commits](https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626)
 
 ---
 
