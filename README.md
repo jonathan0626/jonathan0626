@@ -9,27 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.jonathan-peng.com/">
-    <picture>
-      <source media="(max-width: 478px)" srcset="./assets/links/portfolio-small.svg">
-      <source media="(max-width: 946px)" srcset="./assets/links/portfolio-medium.svg">
-      <img src="./assets/links/portfolio.svg" width="32%" alt="Portfolio">
-    </picture>
-  </a>
-  <a href="https://www.linkedin.com/in/jonathan-peng-292ba517a/">
-    <picture>
-      <source media="(max-width: 478px)" srcset="./assets/links/linkedin-small.svg">
-      <source media="(max-width: 946px)" srcset="./assets/links/linkedin-medium.svg">
-      <img src="./assets/links/linkedin.svg" width="32%" alt="LinkedIn">
-    </picture>
-  </a>
-  <a href="mailto:arroyoisalsogood@gmail.com">
-    <picture>
-      <source media="(max-width: 478px)" srcset="./assets/links/email-small.svg">
-      <source media="(max-width: 946px)" srcset="./assets/links/email-medium.svg">
-      <img src="./assets/links/email.svg" width="32%" alt="Email">
-    </picture>
-  </a>
+  <a href="https://www.jonathan-peng.com/"><picture><source media="(max-width: 478px)" srcset="./assets/links/portfolio-small.svg"><source media="(max-width: 946px)" srcset="./assets/links/portfolio-medium.svg"><img src="./assets/links/portfolio.svg" width="32%" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/jonathan-peng-292ba517a/"><picture><source media="(max-width: 478px)" srcset="./assets/links/linkedin-small.svg"><source media="(max-width: 946px)" srcset="./assets/links/linkedin-medium.svg"><img src="./assets/links/linkedin.svg" width="32%" alt="LinkedIn"></picture></a>
+  <a href="mailto:arroyoisalsogood@gmail.com"><picture><source media="(max-width: 478px)" srcset="./assets/links/email-small.svg"><source media="(max-width: 946px)" srcset="./assets/links/email-medium.svg"><img src="./assets/links/email.svg" width="32%" alt="Email"></picture></a>
 </p>
 
 ## Selected projects
@@ -73,27 +55,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/shorts/M061XBo8QGg">
-    <picture>
-      <source media="(max-width: 379px)" srcset="./assets/links/video-tiny.svg">
-      <source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/video-small.svg">
-      <img src="./assets/links/video.svg" alt="Video">
-    </picture>
-  </a>
-  <a href="https://muen1019.github.io/TurnDeal/story/#journey">
-    <picture>
-      <source media="(max-width: 379px)" srcset="./assets/links/story-tiny.svg">
-      <source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/story-small.svg">
-      <img src="./assets/links/story.svg" alt="Our story">
-    </picture>
-  </a>
-  <a href="https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626">
-    <picture>
-      <source media="(max-width: 379px)" srcset="./assets/links/commits-tiny.svg">
-      <source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/commits-small.svg">
-      <img src="./assets/links/commits.svg" alt="My commits">
-    </picture>
-  </a>
+  <a href="https://www.youtube.com/shorts/M061XBo8QGg"><picture><source media="(max-width: 379px)" srcset="./assets/links/video-tiny.svg"><source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/video-small.svg"><img src="./assets/links/video.svg" alt="Video"></picture></a>
+  <a href="https://muen1019.github.io/TurnDeal/story/#journey"><picture><source media="(max-width: 379px)" srcset="./assets/links/story-tiny.svg"><source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/story-small.svg"><img src="./assets/links/story.svg" alt="Our story"></picture></a>
+  <a href="https://github.com/muen1019/TurnDeal/commits/main/?author=jonathan0626"><picture><source media="(max-width: 379px)" srcset="./assets/links/commits-tiny.svg"><source media="(max-width: 552px), (min-width: 768px) and (max-width: 808px)" srcset="./assets/links/commits-small.svg"><img src="./assets/links/commits.svg" alt="My commits"></picture></a>
 </p>
 
 ---
@@ -133,10 +97,4 @@
 
 <p align="center">
   <a href="https://github.com/jonathan0626/jonathan_propmenu"><picture><source media="(max-width: 498px)" srcset="./assets/gallery/fivem-propmenu-phone.svg"><source media="(max-width: 1100px)" srcset="./assets/gallery/fivem-propmenu-compact.svg"><img src="./assets/gallery/fivem-propmenu-wide.svg" width="19.6%" alt="FiveM · Prop Menu"></picture></a><a href="https://github.com/jonathan0626/jonathan_npc"><picture><source media="(max-width: 498px)" srcset="./assets/gallery/fivem-npc-phone.svg"><source media="(max-width: 1100px)" srcset="./assets/gallery/fivem-npc-compact.svg"><img src="./assets/gallery/fivem-npc-wide.svg" width="19.6%" alt="FiveM · Custom NPCs"></picture></a><a href="https://github.com/jonathan0626/jonathan_bike"><picture><source media="(max-width: 498px)" srcset="./assets/gallery/fivem-bike-phone.svg"><source media="(max-width: 1100px)" srcset="./assets/gallery/fivem-bike-compact.svg"><img src="./assets/gallery/fivem-bike-wide.svg" width="19.6%" alt="FiveM · Portable Bikes"></picture></a><a href="https://github.com/jonathan0626/jonathan_animal"><picture><source media="(max-width: 498px)" srcset="./assets/gallery/fivem-animal-phone.svg"><source media="(max-width: 1100px)" srcset="./assets/gallery/fivem-animal-compact.svg"><img src="./assets/gallery/fivem-animal-wide.svg" width="19.6%" alt="FiveM · Animal Capture"></picture></a><a href="https://github.com/jonathan0626/jonathan_object"><picture><source media="(max-width: 498px)" srcset="./assets/gallery/fivem-object-phone.svg"><source media="(max-width: 1100px)" srcset="./assets/gallery/fivem-object-compact.svg"><img src="./assets/gallery/fivem-object-wide.svg" width="19.6%" alt="FiveM · World Objects"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/jonathan0626/to-do-list">Task list</a> &nbsp;·&nbsp;
-  <a href="https://github.com/jonathan0626/BMI-Caculator">BMI calculator</a> &nbsp;·&nbsp;
-  <a href="https://github.com/jonathan0626?tab=repositories">All repositories ↗</a>
 </p>
