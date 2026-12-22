@@ -62,6 +62,15 @@
 
 ---
 
+### Featured game
+
+Search the vale for chests, duel guardians, and equip a legendary wand and broom.
+
+<p align="center">
+  <a href="https://github.com/jonathan0626/magic-park"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/magic-park-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/magic-park-compact.webp"><img width="98%" src="./assets/gallery/magic-park-wide.webp" alt="Magic Park — Explore a Three.js open world in first person, fly over the castle and cast spells"></picture></a><br>
+  <a href="https://jonathan0626.github.io/magic-park/"><picture><source media="(max-width: 386px)" srcset="./assets/gallery/magic-park-action-mini.svg"><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/magic-park-action-phone.svg"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/magic-park-action-compact.svg"><img width="98%" src="./assets/gallery/magic-park-action-wide.svg" alt="Play Magic Park on keyboard, mouse or touch"></picture></a>
+</p>
+
 ### Robotics
 
 <p align="center">
@@ -70,11 +79,6 @@
 </p>
 
 ### Live demos
-
-<p align="center">
-  <a href="https://github.com/jonathan0626/magic-park"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/magic-park-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/magic-park-compact.webp"><img width="98%" src="./assets/gallery/magic-park-wide.webp" alt="Magic Park — Explore a Three.js open world in first person, fly over the castle and cast spells"></picture></a><br>
-  <a href="https://jonathan0626.github.io/magic-park/"><picture><source media="(max-width: 386px)" srcset="./assets/gallery/magic-park-action-mini.svg"><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/magic-park-action-phone.svg"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/magic-park-action-compact.svg"><img width="98%" src="./assets/gallery/magic-park-action-wide.svg" alt="Play Magic Park on keyboard, mouse or touch"></picture></a>
-</p>
 
 <p align="center">
   <a href="https://github.com/jonathan0626/neural-architect"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/architect-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/architect-compact.webp"><img width="49%" src="./assets/gallery/architect-wide.webp" alt="Neural Architect — Compare edges, brightness and color in a photograph"></picture></a><a href="https://github.com/jonathan0626/hypothermia"><picture><source media="(max-width: 555px), (min-width: 768px) and (max-width: 861px)" srcset="./assets/gallery/thermal-phone.webp"><source media="(max-width: 701px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/gallery/thermal-compact.webp"><img width="49%" src="./assets/gallery/thermal-wide.webp" alt="Hypothermia Simulator — Explore 12 hours of heat transfer in a sleeping bag"></picture></a><br>
