@@ -16,7 +16,8 @@ The tool uses the public GitHub REST API to look up repositories owned by `jonat
 | --- | --- |
 | Project | The exact repository name appears in the owner's public catalog. |
 | Demo | Pages is enabled, the project URL matches the repository homepage and the site returns a nonempty HTML response without a redirect. |
-| Download | The linked release tag resolves to the same URL and includes an uploaded, nonempty asset. |
+| Release | The linked tag resolves to the same URL and includes an uploaded, nonempty asset. |
+| Latest download | The latest release includes an uploaded, nonempty file with the exact name from the button. |
 
 A failed check prints the affected URL or API error and exits with status 1. If GitHub limits anonymous requests or a network call times out, retry before changing the link. The tool skips other owners, external sites and in-page section checks. It does not run the demos or download release files.
 

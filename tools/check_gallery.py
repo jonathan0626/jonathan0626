@@ -77,15 +77,24 @@ def audit(links, fetch=github, visit=probe):
                 else:
                     demos.add(link)
             elif path != f"{OWNER}/{name}":
-                tag = re.fullmatch(r"releases/tag/(.+)", path.split("/", 2)[2])
-                if not tag:
+                shortcut = url.path.split("/", 3)[3]
+                tag = re.fullmatch(r"releases/tag/(.+)", shortcut)
+                latest = re.fullmatch(r"releases/latest/download/([^/]+)", shortcut)
+                if latest and not url.query and not url.fragment:
+                    asset_name = unquote(latest[1])
+                    release = fetch(f"/repos/{OWNER}/{name}/releases/latest")
+                    valid = any(a["name"] == asset_name and a["state"] == "uploaded"
+                                and a["size"] > 0 for a in release["assets"])
+                elif tag:
+                    version = quote(unquote(tag[1]), safe="")
+                    release = fetch(f"/repos/{OWNER}/{name}/releases/tags/{version}")
+                    valid = release["html_url"] == link and any(
+                        a["state"] == "uploaded" and a["size"] > 0 for a in release["assets"]
+                    )
+                else:
                     problems.append(f"Unexpected project shortcut: {link}")
                     continue
-                version = quote(unquote(tag[1]), safe="")
-                release = fetch(f"/repos/{OWNER}/{name}/releases/tags/{version}")
-                if release["html_url"] != link or not any(
-                    a["state"] == "uploaded" and a["size"] > 0 for a in release["assets"]
-                ):
+                if not valid:
                     problems.append(f"Missing published download: {link}")
                 else:
                     releases.add(link)
