@@ -7,6 +7,7 @@ from check_gallery import OWNER, PAGES, audit, catalog
 PROJECT = f"https://github.com/{OWNER}/project"
 DEMO = f"https://{PAGES}/project/"
 RELEASE = PROJECT + "/releases/tag/v2.0"
+LATEST = PROJECT + "/releases/latest/download/desktop%20x64.zip"
 
 
 class GalleryTests(unittest.TestCase):
@@ -19,7 +20,8 @@ class GalleryTests(unittest.TestCase):
         self.calls.append(path)
         if path == f"/users/{OWNER}/repos?type=owner&per_page=100&page=1":
             return [self.repo]
-        if path == f"/repos/{OWNER}/project/releases/tags/v2.0":
+        if path in (f"/repos/{OWNER}/project/releases/tags/v2.0",
+                    f"/repos/{OWNER}/project/releases/latest"):
             return self.release
         self.fail(path)
 
@@ -63,6 +65,21 @@ class GalleryTests(unittest.TestCase):
     def test_catalog_reads_past_first_page(self):
         pages = {1: [{"name": str(i)} for i in range(100)], 2: [self.repo]}
         self.assertIn("project", catalog(lambda path: pages[int(path.rsplit("=", 1)[1])]))
+
+    def test_latest_download_matches_the_named_asset_without_downloading(self):
+        self.release["assets"][0]["name"] = "desktop x64.zip"
+        self.assertEqual(audit([LATEST, LATEST], self.fetch, self.fail), (1, 0, 1, []))
+        self.assertEqual(self.calls.count(f"/repos/{OWNER}/project/releases/latest"), 1)
+
+    def test_another_valid_asset_cannot_mask_a_broken_latest_download(self):
+        other = {"name": "source.zip", "state": "uploaded", "size": 42}
+        for state, size in [("uploaded", 0), ("starter", 42)]:
+            self.release["assets"] = [other, {"name": "desktop x64.zip", "state": state, "size": size}]
+            self.assertTrue(audit([LATEST], self.fetch, self.fail)[-1])
+        self.release["assets"] = [other]
+        self.assertTrue(audit([LATEST], self.fetch, self.fail)[-1])
+        for suffix in ("/", "/other", "?x=1", "#guide"):
+            self.assertTrue(audit([LATEST + suffix], self.fetch, self.fail)[-1])
 
 
 if __name__ == "__main__":
